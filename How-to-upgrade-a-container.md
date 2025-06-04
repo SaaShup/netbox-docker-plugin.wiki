@@ -1,5 +1,3 @@
-# How to upgrade your container with a new version of an image
-
 ## Step 1
 ![change-container-image-step1](https://github.com/user-attachments/assets/b576078e-bf06-42de-ac0a-8718da8b02ff)
 
